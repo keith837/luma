@@ -1,0 +1,23 @@
+{
+  "name": "luma-desktop",
+  "productName": "Luma",
+  "version": "1.0.1",
+  "description": "Luma — 清新、轻盈的跨平台桌面媒体浏览器（macOS / Windows）",
+  "main": "main.js",
+  "private": true,
+  "author": "Luma",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "pack": "bash scripts/package-app.sh"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "hls.js": "^1.6.16"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "45.8.2",
+    "lucide-static": "^0.555.0"
+  }
+}

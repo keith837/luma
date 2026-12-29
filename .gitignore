@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-win/
+build/
+*.dmg
+*.zip
+*.AppImage
+*.exe
+*.apk
+
+# Local / OS files
+.DS_Store
+*.log
+npm-debug.log*
+.env
+.env.*
